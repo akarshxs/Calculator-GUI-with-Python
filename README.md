@@ -38,8 +38,8 @@ Each time a button is pressed, the character is added to the expression and disp
 
 When **=** is pressed:
 
-```python
-result = str(eval(self.expression))
+python
+```result = str(eval(self.expression))```
 Python evaluates the entire expression.
 If something is wrong (like 2++3), the program shows "Error" instead of crashing.
 
